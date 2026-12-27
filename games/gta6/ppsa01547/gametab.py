@@ -36,7 +36,7 @@ DATA = [(0xA349B50, 0xA34C000)]
 # shared block (0xE7C7000..)
 # 01.003.001: the .bss ends at 0xE6E1DA8 (zero after it in the dump, no instruction names it). The page 0xE6E2000 is
 # where 01.002.001 kept ps5-mvfg's block free: no ps5-mvfg for 01.003.001 (game_ppsa01547.c other_fg_bytes = 0)
-BSS = [(0xE6E1DB0, 0xE6E3000)]
+BSS = [(0xE6E1E00, 0xE6E3000)]
 
 # code: anywhere in the game's code padding (game.c pad_lo..pad_hi); this is only where the generator makes the
 # bytes, the loader moves them to the place it finds
