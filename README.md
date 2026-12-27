@@ -3,10 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Swordpdf/ps5-fgng/releases/latest"><img src="https://img.shields.io/github/v/release/Swordpdf/ps5-fgng?style=flat-square&color=ff4fb8&label=release" alt="Latest release"></a>
+  <a href="https://github.com/esershnr/ps5-fgng/releases/latest"><img src="https://img.shields.io/github/v/release/esershnr/ps5-fgng?style=flat-square&color=ff4fb8&label=release" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-965aff?style=flat-square" alt="License: GPL-3.0"></a>
-  <img src="https://img.shields.io/badge/PS5%20%C2%B7%20PS5%20Pro-jailbroken-3fe0ff?style=flat-square" alt="PS5 and PS5 Pro, jailbroken">
+  <img src="https://img.shields.io/badge/PS5%20%C2%B7%20PS5%20Pro-FW%201.00--14.42-3fe0ff?style=flat-square" alt="PS5 and PS5 Pro, FW 1.00-14.42">
 </p>
+
+> **Universal GTA VI & FW 14.40/14.42 Fork**
+>
+> This fork of [Swordpdf/ps5-fgng](https://github.com/Swordpdf/ps5-fgng) (`lsfg4` branch) provides a single universal ELF for GTA VI on jailbroken PS5 and PS5 Pro across FW `1.00`-`14.42`:
+>
+> - **Firmware:** `1.00`-`14.42` (compiled against [ps5-payload-dev/sdk](https://github.com/ps5-payload-dev/sdk) with 14.40/14.42 `crt1.o` support and raw read fallback in the loader).
+> - **GTA VI Title IDs:** `PPSA38500` (US), `PPSA01547` (EU), `PPSA29660` (JP/Asia).
+> - **Game Versions:** `01.002.001` and `01.003.001` (auto-detected at runtime from `eboot.bin`).
+> - **Sirius Turkish Patch compatibility:** On `01.003.001`, FGNG's `.bss` base is shifted from `0xE6E1DB0` to `0xE6E1E00` so `0xE6E1DB0..0xE6E1DFF` remains free for the [Sirius Çeviri](https://siriusceviri.com) Turkish patch (the translation ELF is not redistributed here).
+> - **LSFG 4.0 pack:** Not redistributed. Built-in FSR 3.1 works out of the box; for optional LSFG 4.0, generate `lsfg4.ngp` from your own Lossless Scaling copy via the upstream builder: https://swordpdf.github.io/ps5-fgng/builder/
+> - **Credits & Upstream PRs:** Built on upstream FGNG by [@Swordpdf](https://github.com/Swordpdf) and [@bsk193](https://github.com/bsk193), merging [PR #279](https://github.com/Swordpdf/ps5-fgng/pull/279) (`01.003.001` profile) and inspired by [PR #281](https://github.com/Swordpdf/ps5-fgng/pull/281) by [@jamesst20](https://github.com/jamesst20) (multi-title support) and [PR #310](https://github.com/Swordpdf/ps5-fgng/pull/310) by [@lippdev](https://github.com/lippdev) (FW 14.40 SDK loader build), using [ps5-payload-dev/sdk](https://github.com/ps5-payload-dev/sdk) by [@john-tornblom](https://github.com/john-tornblom).
 
 <p align="center">
   <b>Frame generation for a PS5 game, on a jailbroken PS5 or PS5 Pro.</b><br>
@@ -14,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Swordpdf/ps5-fgng/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/esershnr/ps5-fgng/releases/latest"><b>Download</b></a> ·
   <a href="#getting-started"><b>Getting started</b></a> ·
   <a href="#lossless-scaling-lsfg-40"><b>LSFG 4.0</b></a> ·
   <a href="docs/REFERENCE.md"><b>Reference</b></a>
